@@ -1,0 +1,5 @@
+{
+  "name": "LingoSync",
+  "description": "A modern English study tool that synchronizes MP3 audio with SRT subtitles, featuring AI-powered contextual dictionary lookup.",
+  "requestFramePermissions": []
+}
